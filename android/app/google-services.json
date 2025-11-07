@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "806939996126",
+    "project_id": "marfit-app",
+    "storage_bucket": "marfit-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806939996126:android:3f4040600e88e695af374f",
+        "android_client_info": {
+          "package_name": "com.example.marfit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "806939996126-p7frgjq4f3sfasnustd088sk8dc0fhbu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS_3LD0slS5JTGGzu8sLRXNilEZciUjuE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "806939996126-p7frgjq4f3sfasnustd088sk8dc0fhbu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "806939996126-nqnaqhles5mrlbab7ohm1u7id0n2tmle.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.marfit"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
